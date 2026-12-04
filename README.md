@@ -1,26 +1,28 @@
-# Nicky De Westelinck | *Modern Workplace Consultant*
+# Nicky De Westelinck | *Microsoft MVP* | *Modern Workplace Consultant*
 ## 👨🏻‍💻 About Me
-Hi there 👋🏻, my name is Nicky De Westelinck and I'm a Modern Workplace Expert for [Wortell Belgium](https://www.wortell.be). I was born in the magical year 1982 (the year that the groundbreaking album “Thriller” by the late Michael Jackson was released and also the debut of the popular science fiction movie “E.T. the Extra-Terrestrial”), in the beautiful city of Antwerp, Belgium.
+Hi, I’m Nicky De Westelinck, a Modern Workplace Consultant at Wortell Belgium, specialising in Microsoft Intune and the Microsoft 365 ecosystem. I help organisations design, secure, and optimise modern workplace environments, with a strong focus on endpoint management, identity, and productivity.
 
-Besides my life as a consultant and my interest in IT, I’m also interested in basketball (passive and a little bit active), rum & cigars, beer, nature walks, and books (Toni Coppers, Dan Brown, etc).
+I am passionate about using technology to create efficient, secure, and user-friendly digital workplaces, enabling businesses to get the most out of Microsoft 365, Microsoft Intune, and cloud-first solutions.
 
-But the most important people in my life are my family, my lovely girlfriend, and our two crazy cats (Fonzie and Mokka).
+Born in 1982, the same year the iconic Commodore 64 was released, alongside classic films like E.T. the Extra-Terrestrial, Blade Runner, and The Thing, and legendary music such as “Eye of the Tiger” and Michael Jackson’s Thriller, I grew up in an era that shaped my fascination with technology.
 
-My main focus is projects regarding **Microsoft Intune**. 
+## Community
 
-## ⚙️ My Experience
-It all started back in 2009, the year I decided to take an IT course and became a Network Administrator. After doing an internship, I was offered a contract so my career in IT was launched (big thanks to everybody at [ECX ICT Business Solutions](https://www.ecx.be)). Started as a Helpdesk Engineer, Junior System Engineer, and finally became a System Engineer.
+In December 2024, I co-founded the Workplace Ninjas User Group Belgium, an initiative focused on bringing together IT professionals passionate about Microsoft Endpoint Management, Intune, and modern workplace technologies.
 
-The past couple of years a created a big interest in everything related to Microsoft 365, so this became my main focus. To give my career a second boost I decided to join Wortell Belgium (formerly known as Synergics) in February 2020 as a Microsoft 365 Support Engineer. My enthusiasm for the job gave me the opportunity to join the Project team in June 2021, as a Modern Workplace Consultant.
-After 4 years I decided to leave Wortell and join Arxus as a Modern Workplace Expert with a focus on Microsoft Intune. In April 2025 I decided to go back and join forces again with Wortell Belgium as a Senior Modern Workplace Consultant.
+The community is built around knowledge sharing, networking, and collaboration. For me, connecting with like-minded professionals and exchanging ideas is one of the most rewarding aspects of working in IT.
 
-My main focus/passion is Microsoft Intune but also Teams Administration, Exchange Online migrations, and Microsoft 365 Administration are part of the job.
+Together with a fellow Microsoft Certified Trainer, I also co-founded the Belgian MCT Community. Our goal is to connect MCTs across Belgium, enabling them to share experiences, insights, tips, and best practices.
 
-As of August 2021, I’m also a Microsoft Certified Trainer, something I want to become more active in the future.
+We currently host the community through a LinkedIn group, with plans to grow into a more active and engaged platform over time.
 
-## 🔮 Where do I see myself in the future?
-I think everybody with a passion has a certain ambition in life. Mine is to become more active in Tech Communities, attend events and become an expert in Microsoft Intune. Who knows, maybe one day a Microsoft MVP!
-Never stop dreaming, right?
+## Speaking
+
+I regularly speak at events across Europe — from local user group meetups to international conferences. Topics I cover include Microsoft Intune, Android Enterprise, Microsoft 365 security, and endpoint management strategy.
+
+Some highlights: **Experts Live UK 2026**, **European MCT Summit 2026** in Sarajevo, **Workplace Ninjas Germany 2026**, and a panel at the **MCT Summit 2025** in Manchester discussing what makes a great trainer.
+
+Have a community event or conference in mind? I’d love to hear about it.
 
 ## 👉🏻 Get in touch
 Do you want to get in touch? Feel free to connect on my socials! 👍🏻
